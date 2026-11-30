@@ -1,0 +1,8 @@
+.env
+infra/seaweedfs/s3.json
+eval/results*.md
+__pycache__/
+*.pyc
+.venv/
+customer-docs/
+eval/questions.csv
